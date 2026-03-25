@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>MusicNotes Mobile</title>
+    <style>
+        :root {
+            --bg: #000000; --card: #121212; --text: #ffffff;
+            --accent: #00a8ff; --danger: #ff4757; --success: #2ed573; --border: #222;
+        }
+        .light {
+            --bg: #f8f9fa; --card: #ffffff; --text: #212529;
+            --accent: #007bff; --danger: #dc3545; --success: #28a745; --border: #dee2e6;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background-color: var(--bg); color: var(--text);
+            margin: 0; padding: 0; transition: 0.3s;
+            display: flex; flex-direction: column; height: 100vh;
+        }
+
+        /* HEADER MOBILE */
+        header {
+            background: var(--card); padding: 15px;
+            display: flex; justify-content: space-between; align-items: center;
+            border-bottom: 1px solid var(--border); sticky; top: 0; z-index: 100;
+        }
+
+        /* MENU LATERAL (DRAWER NO MOBILE) */
+        #sidebar {
+            position: fixed; left: -280px; top: 0; width: 280px; height: 100%;
